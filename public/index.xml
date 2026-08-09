@@ -6,7 +6,7 @@
     <description>Recent content on arushi patel</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 03 Jul 2026 12:57:21 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 09 Aug 2026 22:06:16 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Electronics Enclosure - Purdue ROV</title>
@@ -42,6 +42,13 @@
       <pubDate>Sat, 12 Jul 2025 23:18:19 +0530</pubDate>
       <guid>http://localhost:1313/projects/skateboard/</guid>
       <description>&lt;p&gt;&lt;em&gt;May 2025 - August 2025&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Goal:&lt;/strong&gt; To build a prototype of an intelligent fork for pallet transportation to be used in warehouses and factories.&lt;/p&gt;&#xA;&lt;p&gt;I undertook this project in the summer of 2025, during my internship at ATI Motors. &amp;ldquo;Skateboard&amp;rdquo; was the nickname given to the project.&lt;/p&gt;&#xA;&lt;img&#xA;  src=&#39;http://localhost:1313/files/Final-skateboard.jpg&#39;&#xA;  alt=&#39;Sketch&#39;&#xA;  style=&#39;width:60%;&#xA;  &#39;&#xA;  loading=&#34;lazy&#34;&#xA;/&gt;&#xA;&lt;p&gt;The skateboard’s key advantage over pallet movers and similar machines is its ability to move omnidirectionally and perform zero-radius turns. This increases positional accuracy and could potentially save time and space. It also uses an electronic differential rather than a mechanical one, which is more compact and precise.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Audio Equalizer - ECE 2K7</title>
+      <link>http://localhost:1313/projects/audio-equalizer/</link>
+      <pubDate>Sun, 09 Aug 2026 22:06:16 +0530</pubDate>
+      <guid>http://localhost:1313/projects/audio-equalizer/</guid>
+      <description>&lt;p&gt;Take a look at my project report!&lt;/p&gt;&#xA;&lt;iframe&#xA;  src=&#34;http://localhost:1313/PDF/audio_equalizer.pdf&#34;&#xA;  width=&#34;100%&#34;&#xA;  height=&#34;900px&#34;&#xA;  style=&#34;border: none;&#34;&gt;&#xA;&lt;/iframe&gt;</description>
     </item>
     <item>
       <title>Shape-Sorter (Mailbox) Game - Purdue EPICS</title>

@@ -2,7 +2,7 @@
 date = '2025-10-30T11:40:58-04:00'
 draft = false
 title = 'Shape-Sorter (Mailbox) Game - Purdue EPICS'
-weight = 5
+weight = 6
 +++
 
 *August 2024 – May 2025*

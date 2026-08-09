@@ -2,7 +2,7 @@
 date = '2025-07-13T09:50:34+05:30'
 draft = false
 title = 'Travel Chessboard'
-weight = 6
+weight = 7
 +++
 
 *April 2023 - October 2023*
