@@ -21,4 +21,7 @@
   {{ $portfolio := resources.Get "css/portfolio.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $portfolio.RelPermalink }}">
   {{ if .Params.mathjax }} {{ partial "mathjax.html" . }} {{ end }}
+  {{ if and hugo.IsProduction (not hugo.IsServer) }}
+    <script data-goatcounter="https://arushi354.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {{ end }}
 </head>

@@ -54,14 +54,13 @@ body[a="light"] a:link { color: #8f0075; }
 
 article:has(.about-photo) {
     display: flow-root;
-    margin-top: 1rem;
 }
 
 .about-photo {
     float: right;
     width: min(40%, 225px);
     height: auto;
-    margin: 0 0 0.75rem 1.25rem;
+    margin: 18px 0 0.75rem 1.25rem;
 }
 
 @media (max-width: 420px) {
