@@ -18,5 +18,9 @@
   {{ $sass := resources.Get "css/main.scss" }}
   {{ $style := $sass | css.Sass $options | resources.Fingerprint "sha512" }}
   <link rel="stylesheet" href="{{ $style.Permalink | relURL }}" integrity="{{ $style.Data.Integrity }}" />
+  {{ if .IsHome }}
+    {{ $portfolio := resources.Get "css/portfolio.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $portfolio.RelPermalink }}">
+  {{ end }}
   {{ if .Params.mathjax }} {{ partial "mathjax.html" . }} {{ end }}
 </head>

@@ -13,7 +13,7 @@ In August 2025, I joined the Purdue ROV (Remotely Operated Underwater Vehicle) t
 
 {{< img src="rov/Full ROV Assembly.png" alt="Sketch" width="75%">}}
 
-The 2026 competition, held in Newfoundland & Labrador, Canada, requires our ROV to operate in low-temperature ice tanks, high-velocity flume tanks, and saltwater offshore engineering basins so we had to design our ROV with these conditions in mind. 
+The 2026 competition, held in Newfoundland & Labrador, Canada, required our ROV to operate in low-temperature ice tanks, high-velocity flume tanks, and saltwater offshore engineering basins so we had to design our ROV with these conditions in mind. 
 
 #### Prerequisites for the Electronics Enclosure
 

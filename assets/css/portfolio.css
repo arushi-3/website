@@ -1,0 +1,52 @@
+.portfolio-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding: 0.75rem 0;
+    background: inherit;
+}
+
+body[a="light"] .portfolio-nav { background: #fff; }
+body[a="dark"] .portfolio-nav { background: #000; }
+
+.portfolio-nav a {
+    padding: 0.25rem 0.45rem;
+    font-size: 0.875em;
+}
+
+.portfolio-nav a[aria-current="location"] {
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.portfolio-section {
+    padding: 0.75rem 0 1.5rem;
+    scroll-margin-top: 7rem;
+}
+
+body[a] .portfolio-section:target { background: transparent; }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+    gap: 1rem;
+}
+
+.project-card img {
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 0.75rem;
+}
+
+.project-card h3 {
+    margin: 0;
+    padding: 0.75rem;
+    font-size: 1rem;
+}

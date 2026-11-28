@@ -1,12 +1,70 @@
 {{ define "main" }}
+{{ $sections := slice "Projects" "Awards" "Contact" }}
+<h1>{{ .Site.Title }}</h1>
+<nav class="portfolio-nav" aria-label="Homepage sections">
+    <a href="#about" aria-current="location">About</a>
+    {{ with .Site.GetPage "/experience" }}<a href="{{ .RelPermalink }}">Experience</a>{{ end }}
+    {{ range $sections }}
+        <a href="#{{ lower . }}">{{ . }}</a>
+    {{ end }}
+    <a class="resume-link" href="{{ "PDF/resume.pdf" | relURL }}">Resume ↗</a>
+</nav>
 
-<header>
-    <h1>{{ $.Site.Title }}</h1>
-    {{- if $.Site.Params.theme_config.show_description -}}
-        <p>{{ $.Site.Params.description }}</p>
-    {{- end -}}
+<header class="portfolio-section portfolio-intro" id="about">
+    {{ .Content }}
 </header>
-{{ .Content }}
-{{ partial "menu_item.html" (dict "context" . "collection" $.Site.Data.menu.entries) }}
 
+{{ range .Site.Data.menu.entries }}
+    {{ if eq .title "Projects" }}
+        <section class="portfolio-section" id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="project-grid">
+                {{ range where $.Site.RegularPages "Section" .post_list.section }}
+                    {{ $cover := index $.Site.Data.project_covers .File.ContentBaseName }}
+                    <a class="project-card" href="{{ .RelPermalink }}">
+                        {{ with $cover }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}
+                        <h3>{{ .Title }}</h3>
+                    </a>
+                {{ end }}
+            </div>
+        </section>
+    {{ else if eq .title "Awards" }}
+        <section class="portfolio-section" id="awards" aria-labelledby="awards-title">
+            <h2 id="awards-title">Awards</h2>
+            {{ partial "menu_item.html" (dict "context" $ "collection" .entries) }}
+        </section>
+    {{ else if eq .title "Contact me!" }}
+        <section class="portfolio-section" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            {{ partial "menu_item.html" (dict "context" $ "collection" .entries) }}
+        </section>
+    {{ end }}
+{{ end }}
+
+<script>
+    const nav = document.querySelector(".portfolio-nav");
+    const sectionLinks = [...nav.querySelectorAll('a[href^="#"]')];
+    const sections = sectionLinks.map(link => document.getElementById(link.hash.slice(1)));
+
+    function updateCurrentSection() {
+        const offset = parseFloat(getComputedStyle(sections[0]).scrollMarginTop) + 2;
+        let current = 0;
+        sections.forEach((section, index) => {
+            if (section && section.getBoundingClientRect().top <= offset) current = index;
+        });
+        if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            const target = sectionLinks.findIndex(link => link.hash === window.location.hash);
+            current = target >= current ? target : sections.length - 1;
+        }
+        sectionLinks.forEach((link, index) => {
+            if (index === current) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+        });
+    }
+
+    window.addEventListener("scroll", updateCurrentSection, { passive: true });
+    window.addEventListener("resize", updateCurrentSection);
+    window.addEventListener("hashchange", updateCurrentSection);
+    updateCurrentSection();
+</script>
 {{ end }}

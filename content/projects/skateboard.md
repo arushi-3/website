@@ -60,7 +60,7 @@ Ultimately I chose the third option and ran a web server on my laptop to control
 
 #### Issues Faced with Electronics 
 
-1. **Large time delay between data fetching and execution -** After testing the Flask server to find the problem area, I found that the Arduino was struggling to parse the data. I modified the code so that data was sent as a string (a small package of files) rather than a JSON> 
+1. **Large time delay between data fetching and execution -** After testing the Flask server to find the problem area, I found that the Arduino was struggling to parse the data. I modified the code so that data was sent as a string (a small package of files) rather than a JSON. 
 2. **Damage of an Arduino -** During testing, I fried one of the Arduinos. It would take a while to receive another, so I modified the code such that both drive units recieve instructions from one Arduino, and both Motor Driver Shields are stacked on top of each other. 
 
 #### Assembly

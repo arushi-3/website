@@ -36,7 +36,7 @@ Some issues I faced were-
 My solutions were- 
 1. I changed the CAD to make sure the linkage interfaces were flush with each other. I also verified that they all met at a single point
 2. I modified the design to include shoulder screws and bearings for smoother rotation.
-3. I used Onshape to make the wing the shape of a NCAA airfoil.
+3. I used Onshape to make the wing the shape of a NACA airfoil.
 4. I reprinted the linkages in Onyx, a stronger carbon fiber and nylon composite.
 5. I created a method for the wing to be printed in two parts, with an M2 screw in the middle.
 

@@ -1,6 +1,6 @@
 +++
 date = '2026-08-09T22:06:16+05:30'
-draft = false
+draft = true
 title = 'Audio Equalizer - ECE 2K7'
 weight = 5
 +++
