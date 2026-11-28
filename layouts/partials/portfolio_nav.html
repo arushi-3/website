@@ -1,0 +1,11 @@
+<h1>{{ if .IsHome }}{{ .Site.Title }}{{ else }}<a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>{{ end }}</h1>
+<nav class="portfolio-nav" aria-label="Portfolio">
+    {{ $current := . }}
+    <a href="{{ .Site.Home.RelPermalink }}"{{ if or .IsHome (eq .Path "/about") }} aria-current="page"{{ end }}>About</a>
+    {{ range slice "/experience" "/projects" "/awards" "/contact" }}
+        {{ with $current.Site.GetPage . }}
+            <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        {{ end }}
+    {{ end }}
+    <a href="{{ "PDF/resume.pdf" | relURL }}" target="_blank" rel="noopener" aria-label="Resume (opens in a new tab)">Resume ↗</a>
+</nav>

@@ -1,5 +1,10 @@
+{{- $src := .Get "src" -}}
+{{- $url := $src | relURL -}}
+{{- with .Page.Resources.Get $src -}}
+  {{- $url = .RelPermalink -}}
+{{- end -}}
 <img
-  src='{{ (.Get "src") | relURL }}'
+  src='{{ $url }}'
   alt='{{ .Get "alt" }}'
   style='
     {{- with .Get "width" }}width:{{.}};{{ end }}

@@ -1,3 +1,0 @@
-{{ range where .Site.Data.menu.entries "title" "Experiences" }}
-    {{ partial "menu_item.html" (dict "context" $.Page "collection" .entries) }}
-{{ end }}

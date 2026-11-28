@@ -1,3 +1,23 @@
+body[a="light"] a:link { color: #8f0075; }
+
+article:has(.about-photo) {
+    display: flow-root;
+    margin-top: 1rem;
+}
+
+.about-photo {
+    float: right;
+    width: min(40%, 225px);
+    height: auto;
+    margin: 0 0 0.75rem 1.25rem;
+}
+
+@media (max-width: 420px) {
+    .about-photo {
+        margin-left: 0.75rem;
+    }
+}
+
 .portfolio-nav {
     position: sticky;
     top: 0;
@@ -17,18 +37,11 @@ body[a="dark"] .portfolio-nav { background: #000; }
     font-size: 0.875em;
 }
 
-.portfolio-nav a[aria-current="location"] {
+.portfolio-nav a[aria-current="page"] {
     font-weight: bold;
     text-decoration: underline;
     text-underline-offset: 0.25em;
 }
-
-.portfolio-section {
-    padding: 0.75rem 0 1.5rem;
-    scroll-margin-top: 7rem;
-}
-
-body[a] .portfolio-section:target { background: transparent; }
 
 .project-grid {
     display: grid;
@@ -45,8 +58,18 @@ body[a] .portfolio-section:target { background: transparent; }
     border-radius: 0.75rem;
 }
 
+.project-card-label {
+    padding: 0.75rem;
+}
+
 .project-card h3 {
     margin: 0;
-    padding: 0.75rem;
     font-size: 1rem;
+}
+
+.project-card-context {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+    color: inherit;
 }

@@ -4,6 +4,7 @@
     <body a="{{ $.Site.Params.theme_config.appearance | default "auto" }}">
         <main class="page-content" aria-label="Content">
             <div class="w">
+                {{ if or .IsHome .Params.portfolio }}{{ partial "portfolio_nav.html" . }}{{ end }}
                 {{- block "main" . }}{{- end }}
                 {{ partial "footer.html" }}
             </div>

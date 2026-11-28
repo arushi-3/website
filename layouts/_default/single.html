@@ -1,8 +1,12 @@
 {{ define "main" }}
-{{ partial "back_link.html" .}}
+{{ if eq .Section "projects" }}
+    {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">← Past Projects</a>{{ end }}
+{{ else if not .Params.portfolio }}
+    {{ partial "back_link.html" . }}
+{{ end }}
 
 <article>
-    <h1>{{ .Title }}</h1>
+    {{ if not .Params.portfolio }}<h1>{{ .Title }}</h1>{{ end }}
 
     {{ if .Params.toc }}
         <aside {{ if .Params.tocBorder }} class="toc" {{ end }}>
@@ -11,5 +15,10 @@
     {{ end }}
 
     {{ .Content }}
+    {{ with .Params.menu_title }}
+        {{ range where $.Site.Data.menu.entries "title" . }}
+            {{ partial "menu_item.html" (dict "context" $ "collection" .entries) }}
+        {{ end }}
+    {{ end }}
 </article>
 {{ end }}

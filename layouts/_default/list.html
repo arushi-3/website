@@ -1,8 +1,26 @@
 {{ define "main" }}
+{{ if and .Params.portfolio (eq .Section "projects") }}
+    {{ .Content }}
+    <div class="project-grid">
+        {{ range .RegularPages }}
+            {{ $titleParts := split .Title " - " }}
+            <a class="project-card" href="{{ .RelPermalink }}" target="_blank" rel="noopener" aria-label="{{ .Title }} (opens in a new tab)">
+                {{ with .Resources.Get "cover.webp" }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" decoding="async">{{ end }}
+                <div class="project-card-label">
+                    <h3>{{ index $titleParts 0 }}</h3>
+                    {{ if gt (len $titleParts) 1 }}
+                        <span class="project-card-context">{{ delimit (after 1 $titleParts) " - " }}</span>
+                    {{ end }}
+                </div>
+            </a>
+        {{ end }}
+    </div>
+{{ else }}
 {{ partial "back_link.html" .}}
 
 <h1>{{ .Title }}</h1>
 
 {{ .Content }}
 {{ partial "post_list.html" (dict "context" . "section" .Section)}}
+{{ end }}
 {{ end }}

@@ -1,6 +1,11 @@
+{{- $src := .Get "src" -}}
+{{- $url := $src | relURL -}}
+{{- with .Page.Resources.Get $src -}}
+  {{- $url = .RelPermalink -}}
+{{- end -}}
 <div style="text-align: center;">
   <video controls style="width:{{ .Get "width" | default "100%" }}; display:inline-block;" playsinline>
-    <source src='{{ .Get "src" | relURL }}' type="video/mp4">
+    <source src='{{ $url }}'{{ if hasSuffix $src ".mp4" }} type="video/mp4"{{ end }}>
     {{ .Get "alt" | default "Your browser does not support the video tag." }}
   </video>
 </div>

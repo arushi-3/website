@@ -17,8 +17,8 @@ The lid prevents the electronics from contacting water and has all the team memb
 
 The plate has scaffolding to hold the electronic stack and holes for binders.
 
-{{< img src="rov/Lid1-rov.png" alt="Sketch" width="70%">}}
-{{< img src="rov/Assembly1-rov.png" alt="Sketch" width="70%">}}
+{{< img src="/projects/rov/images/initial-enclosure-lid.png" alt="Sketch" width="70%">}}
+{{< img src="/projects/rov/images/top-hat-initial-assembly.png" alt="Sketch" width="70%">}}
 
 #### Carrier Plate
 
