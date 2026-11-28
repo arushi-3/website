@@ -1,4 +1,56 @@
+body[a="light"] {
+    --portfolio-background: #fefdfa;
+    background-color: var(--portfolio-background);
+}
+
 body[a="light"] a:link { color: #8f0075; }
+
+.dated-list {
+    --date-column-width: 12rem;
+    --dated-list-gap: 1rem;
+    --divider-shift: 4px;
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+
+.dated-list::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: calc(var(--date-column-width) + var(--dated-list-gap) / 2 - var(--divider-shift));
+    border-inline-start: 1px solid #ddd;
+}
+
+.awards-list {
+    --divider-shift: 8px;
+}
+
+.dated-list > li {
+    display: grid;
+    grid-template-columns: var(--date-column-width) minmax(0, 1fr);
+    gap: var(--dated-list-gap);
+    margin: 0 0 0.65rem;
+}
+
+@media (max-width: 550px) {
+    .dated-list::before {
+        display: none;
+    }
+
+    .dated-list > li {
+        grid-template-columns: 1fr;
+        gap: 0.15rem;
+    }
+
+    .list-date {
+        font-size: 0.875em;
+    }
+
+    .list-date:empty {
+        display: none;
+    }
+}
 
 article:has(.about-photo) {
     display: flow-root;
@@ -29,7 +81,7 @@ article:has(.about-photo) {
     background: inherit;
 }
 
-body[a="light"] .portfolio-nav { background: #fff; }
+body[a="light"] .portfolio-nav { background: var(--portfolio-background); }
 body[a="dark"] .portfolio-nav { background: #000; }
 
 .portfolio-nav a {
@@ -41,6 +93,12 @@ body[a="dark"] .portfolio-nav { background: #000; }
     font-weight: bold;
     text-decoration: underline;
     text-underline-offset: 0.25em;
+}
+
+#past-projects,
+.publications-and-awards h2 {
+    font-size: 1em;
+    font-weight: bold;
 }
 
 .project-grid {

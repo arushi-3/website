@@ -1,38 +1,49 @@
 [[entries]]
 title = "Experiences"
-    # [[entries.entries.entries]]
-    # title = "[May 2025 - Aug 2025]"
 
   [[entries.entries]]
-  title = "Structures Lead, Purdue IEEE ROV (Remotely Operated Underwater Vehicle)" 
+  role = "Structures Lead"
+  organization = "Purdue IEEE ROV"
+  organization_detail = "Remotely Operated Underwater Vehicle"
+  url = "https://purdueieee.org/committee/rov"
+  dates = "Aug. 2025 – Present"
 
   [[entries.entries]]
-  title = "Undergraduate Researcher, RESEC" 
+  role = "Undergraduate Researcher"
+  organization = "RESEC"
+  url = "https://engineering.purdue.edu/Engr/Ewry"
+  dates = "Aug. 2026 – Present"
 
   [[entries.entries]]
-  title = "Undergraduate Researcher, MARS Lab" 
-    # [[entries.entries.entries]]
-    # title = "[Nov. 2025 - Present]"
+  role = "Undergraduate Researcher"
+  organization = "MARS Lab"
+  url = "https://www.purduemars.com/"
+  dates = "Dec. 2025 – May 2026"
 
   [[entries.entries]]
-  title = "Mechanical Intern, ATI Motors" 
-    # [[entries.entries.entries]]
-    # title = "[May 2025 - Aug. 2025]"
+  role = "Mechanical Intern"
+  organization = "ATI Motors"
+  url = "https://www.atirobotics.ai/"
+  dates = "May–Aug. 2025"
 
   [[entries.entries]]
-  title = "Undergraduate Teaching Assistant, CS 159"
-    # [[entries.entries.entries]]
-    # title = "[Jan 2025 - Dec. 2025]"
+  role = "Treasurer"
+  organization = "Purdue Swim Club"
+  url = "https://boilerlink.purdue.edu/organization/swimclub"
+  dates = "Jan. 2025 – Dec. 2026"
 
   [[entries.entries]]
-  title = "Design Lead, Purdue EPICS (Engineering Projects in Community Service)"
-    # [[entries.entries.entries]]
-    # title = "[Aug 2024 - May 2025]"
+  role = "Undergraduate Teaching Assistant"
+  organization = "CS 159"
+  url = "https://www.cs.purdue.edu/cs159/summer/"
+  dates = "Jan.–Dec. 2025"
 
   [[entries.entries]]
-  title = "Treasurer, Purdue Swim Club"
-      # [[entries.entries.entries]]
-      # title = "[Jan 2025 - Present]"
+  role = "Design Lead"
+  organization = "Purdue EPICS"
+  organization_detail = "Engineering Projects in Community Service"
+  url = "https://engineering.purdue.edu/EPICS"
+  dates = "Aug. 2024 – May 2025"
 
 # [[entries]]
 # title = "Ongoing Projects"
@@ -54,30 +65,22 @@ title = "Awards"
 
   [[entries.entries]]
   title = "John M. Bruce Memorial Scholarship in Mechanical Engineering"
-    # [[entries.entries.entries]]
-    # title = "June 2026"
+  dates = "June 2026"
 
   [[entries.entries]]
   title = "Women in Engineering (WIE) Scholarship"
+  dates = "April 2025"
 
   [[entries.entries]]
   title = "Dean's list and Semester Honors"
+  dates = "Fall 2024 – Spring 2026"
 
-    [[entries.entries.entries]]
-    title = "Fall 2024 (4.0 GPA), Spring 2025 (4.0 GPA), Fall 2025 (4.0 GPA), Spring 2026 (3.94 GPA)"
-  
   [[entries.entries]]
-  title = "King Constantine Award for exceptional service"
+  title = "King Constantine Medal for exceptional service"
+  dates = "March 2024"
 
 # [[entries]]
 # title = 'Look at my <a href="/PDF/resume.pdf">resume</a>!'
 
 [[entries]]
 title = 'Look at my <a href="/PDF/resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>!'
-
-[[entries]]
-title = 'Contact me!'
-  [[entries.entries]]
-  title = "Email: <a href='mailto:arushipatel354@gmail.com'>arushipatel354@gmail.com</a>"
-  [[entries.entries]]
-  title = "Phone no.: <a href='tel:+17654098635'>+1 (765) 409-8635</a>"

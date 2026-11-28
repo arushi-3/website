@@ -4,7 +4,7 @@
     <div class="project-grid">
         {{ range .RegularPages }}
             {{ $titleParts := split .Title " - " }}
-            <a class="project-card" href="{{ .RelPermalink }}" target="_blank" rel="noopener" aria-label="{{ .Title }} (opens in a new tab)">
+            <a class="project-card" href="{{ .RelPermalink }}">
                 {{ with .Resources.Get "cover.webp" }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" decoding="async">{{ end }}
                 <div class="project-card-label">
                     <h3>{{ index $titleParts 0 }}</h3>

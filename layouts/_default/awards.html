@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="publications-and-awards">
+    {{ .Content }}
+    {{ range where .Site.Data.menu.entries "title" .Params.menu_title }}
+        <h2>{{ .title }}</h2>
+        <ul class="dated-list awards-list">
+            {{ range .entries }}
+                <li>
+                    <span class="list-date">{{ .dates }}</span>
+                    <div>
+                        {{ .title }}
+                        {{ with .entries }}
+                            {{ partial "menu_item.html" (dict "context" $ "collection" .) }}
+                        {{ end }}
+                    </div>
+                </li>
+            {{ end }}
+        </ul>
+    {{ end }}
+</article>
+{{ end }}

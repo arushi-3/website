@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article>
+    {{ range where .Site.Data.menu.entries "title" .Params.menu_title }}
+        <ul class="dated-list">
+            {{ range .entries }}
+                <li>
+                    <span class="list-date">{{ .dates }}</span>
+                    <span>{{ .role }}, <a href="{{ .url }}">{{ .organization }}</a>{{ with .organization_detail }} ({{ . }}){{ end }}</span>
+                </li>
+            {{ end }}
+        </ul>
+    {{ end }}
+</article>
+{{ end }}

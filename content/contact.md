@@ -1,5 +1,7 @@
 +++
 title = "Contact"
 portfolio = true
-menu_title = "Contact me!"
 +++
+
+Email: [arushipatel354@gmail.com](mailto:arushipatel354@gmail.com)<br>
+Phone no.: [+1 (765) 409-8635](tel:+17654098635)
