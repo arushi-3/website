@@ -108,16 +108,14 @@ body[a="dark"] .portfolio-nav { background: #000; }
 }
 
 .project-card img {
-    box-sizing: border-box;
     width: 100%;
     aspect-ratio: 16 / 10;
     object-fit: cover;
-    border: 1px solid #ddd;
-    border-radius: 0.75rem;
+    border-radius: 2px;
 }
 
 .project-card-label {
-    padding: 0.75rem;
+    padding: 0.75rem 0;
 }
 
 .project-card h3 {
